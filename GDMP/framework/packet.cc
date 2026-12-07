@@ -9,7 +9,7 @@ void MediaPipePacket::_bind_methods() {
 	ClassDB::bind_method(D_METHOD("clear"), &MediaPipePacket::clear);
 	ClassDB::bind_method(D_METHOD("is_empty"), &MediaPipePacket::is_empty);
 	ClassDB::bind_method(D_METHOD("get_type_name"), &MediaPipePacket::get_type_name);
-	ClassDB::bind_method(D_METHOD("get"), &MediaPipePacket::get);
+	ClassDB::bind_method(D_METHOD("get_value"), &MediaPipePacket::get);
 	ClassDB::bind_method(D_METHOD("set_bool", "value"), &MediaPipePacket::set_bool);
 	ClassDB::bind_method(D_METHOD("set_int32", "value"), &MediaPipePacket::set_int32);
 	ClassDB::bind_method(D_METHOD("set_int64", "value"), &MediaPipePacket::set_int64);

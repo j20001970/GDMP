@@ -16,18 +16,18 @@
 				Clears the content of the packet.
 			</description>
 		</method>
-		<method name="get">
-			<return type="Variant" />
-			<description>
-				Gets the content of the packet.
-				Returns [code]null[/code] if the packet is empty or the type is not supported.
-			</description>
-		</method>
 		<method name="get_type_name">
 			<return type="String" />
 			<description>
 				Returns the type name of the packet.
 				If the packet is empty, or the type is not registered with MediaPipe macros, then empty string is returned.
+			</description>
+		</method>
+		<method name="get_value">
+			<return type="Variant" />
+			<description>
+				Gets the content of the packet.
+				Returns [code]null[/code] if the packet is empty or the type is not supported.
 			</description>
 		</method>
 		<method name="is_empty">
