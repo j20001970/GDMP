@@ -16,7 +16,7 @@ jobs:
       matrix:
         arch: ["arm64", "x86_64"]
     name: macOS ${{ matrix.arch }}
-    runs-on: macos-14
+    runs-on: macos-26
     steps:
       - name: Set Working Directory
         if: ${{ inputs.working-directory != '' }}
