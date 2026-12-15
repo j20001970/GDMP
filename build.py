@@ -54,6 +54,7 @@ def build_desktop(args: Namespace) -> list[str]:
         ],
         "win32": [
             "--noincompatible_enable_cc_toolchain_resolution",
+            "--copt=/Zc:__cplusplus",
             "--copt=/Zc:preprocessor",
             "--copt=/utf-8",
             "--conlyopt=/std:c11",
